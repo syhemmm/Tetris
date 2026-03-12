@@ -1,0 +1,41 @@
+/*ex4*/
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    text-align: center; 
+}
+
+h1 {
+    background-color: #a03978;
+    color: #DDEEEE;
+    border: 3px solid #4e1f40;
+    padding: 10px;
+    width: 300px;
+    margin: 20px auto;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #b88fb2;
+}
+
+td {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #99BBBB;
+}
+
+.vide {
+    background-color: #d189ad;
+}
+
+.occ {
+    background-color: #6e0842;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
